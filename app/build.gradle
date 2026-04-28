@@ -1,0 +1,17 @@
+plugins {
+    id 'application'
+}
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    // Basic dependency for the default Gradle template
+    implementation 'com.google.guava:guava:31.1-jre'
+}
+
+application {
+    // This MUST match the package and class name in your App.java
+    mainClass = 'org.example.App'
+}
